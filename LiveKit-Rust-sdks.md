@@ -224,3 +224,8 @@ Action이 자동으로 수행 되고 Release에 해당 버전의 빌드 파일�
 
 Action을 실행해서 빌드하려면 Github에서 Action => FFI => Run workflow를 누르고 원하는 브랜치를 선택 후 Run workflow 녹색 버튼을 누른다.
 ![image](https://github.com/user-attachments/assets/32ca4a1e-513b-4949-b31a-0a38e85fd2a7)
+
+Draft Release가 되도록 다시 적절한 태그를 달고 커밋 한다.
+
+
+Release에 Draft를 publish 한다.
