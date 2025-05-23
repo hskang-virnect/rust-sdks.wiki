@@ -4,3 +4,4 @@
 Url 변경
 
 이후 install.py 실행.
+![image](https://github.com/user-attachments/assets/6e314d47-a6de-452e-aa04-37384cdae219)
