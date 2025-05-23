@@ -216,3 +216,7 @@ gAxN2l3EiBew4eD+pRkURa7BO7nCprS9Biasa8eRw8LndRPJeHmmFnw=
     }
 }
 ```
+
+
+빌드하려면 Github에서 Action => FFI => Run workflow를 누르고 원하는 브랜치를 선택 후 Run workflow 녹색 버튼을 누른다.
+![image](https://github.com/user-attachments/assets/32ca4a1e-513b-4949-b31a-0a38e85fd2a7)
