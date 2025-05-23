@@ -217,6 +217,10 @@ gAxN2l3EiBew4eD+pRkURa7BO7nCprS9Biasa8eRw8LndRPJeHmmFnw=
 }
 ```
 
+인증부분을 수정 하고 commit 후, 적절한 Tag를 단다. rust-sdks/livekit-ffi@0.12.20 형태인데, 이미 태그가 있을 것이므로 뒤에 v나 원하는 글자를 붙인다.
+![image](https://github.com/user-attachments/assets/2891aeee-d968-4faa-8cac-3929a1fc0671)
+Action이 자동으로 수행 되고 Release에 해당 버전의 빌드 파일이 올라간다.
 
-빌드하려면 Github에서 Action => FFI => Run workflow를 누르고 원하는 브랜치를 선택 후 Run workflow 녹색 버튼을 누른다.
+
+Action을 실행해서 빌드하려면 Github에서 Action => FFI => Run workflow를 누르고 원하는 브랜치를 선택 후 Run workflow 녹색 버튼을 누른다.
 ![image](https://github.com/user-attachments/assets/32ca4a1e-513b-4949-b31a-0a38e85fd2a7)
