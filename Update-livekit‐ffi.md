@@ -1,3 +1,5 @@
+유니티를 끈 상태여야 함.
+
 ![image](https://github.com/user-attachments/assets/da2e02bc-ccf8-455e-9fb9-0b1c6344d0e6)
 
 기존 태그 이름에 맞는 태그로 설정
