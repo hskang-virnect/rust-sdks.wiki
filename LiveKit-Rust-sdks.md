@@ -1,4 +1,7 @@
 
+connect에서 ws_stream을 반환 하는 내부 로직 중 connect_async를 호출하는 부분에 아래 구현 된 메서드를 호출 하면
+인증서를 무시하거나 Root CA를 추가 할 수 있다.
+
 인증서 무시
 ```rust
 #[cfg(feature = "signal-client-tokio")]
