@@ -3,6 +3,7 @@
 https://github.com/livekit/client-sdk-unity
  링크에서 Release 된 SDK를 받아서 압축 해제.
 
+version.ini 파일을 찾아서 수정 해야 함.
 ![image](https://github.com/user-attachments/assets/da2e02bc-ccf8-455e-9fb9-0b1c6344d0e6)
 
 기존 태그 이름에 맞는 태그로 설정
